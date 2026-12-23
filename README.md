@@ -1,5 +1,7 @@
 # Capital Flow Desk — MCP UnlockFlow (thin)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mhr2027r-dotcom-mcp-unlockflow-e3bd9df5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mhr2027r-dotcom-mcp-unlockflow-e3bd9df5)
+
 Thin **stdio** MCP server that exposes **UnlockFlowEvent v1** tools for directory / host listing readiness.
 
 **Product:** CFD Agent Feed (SKU B) sample surface  
